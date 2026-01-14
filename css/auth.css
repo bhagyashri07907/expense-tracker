@@ -1,0 +1,90 @@
+body {
+  background: linear-gradient(135deg, #6c63ff, #3f3d56);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.auth-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+a {
+  color: #6c63ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.password-field span {
+  font-size: 18px;
+  user-select: none;
+}
+
+.strength-text {
+  font-size: 14px;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.strength-weak {
+  color: red;
+}
+
+.strength-medium {
+  color: orange;
+}
+
+.strength-strong {
+  color: green;
+}
+
+
+
+
+
+.forgot-link {
+  margin-top: 10px;
+  text-align: right;
+}
+
+.forgot-link a {
+  color: #6c63ff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
